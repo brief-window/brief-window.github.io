@@ -2,16 +2,16 @@
   "schema_version": 1,
   "repository": "brief-window/brief-window.github.io",
   "workflow": "Refresh Brief Window",
-  "run_id": 51951567761,
-  "run_url": "https://github.com/brief-window/brief-window.github.io/actions/runs/51951567761",
-  "artifact_id": 17913449174,
+  "run_id": 51954960599,
+  "run_url": "https://github.com/brief-window/brief-window.github.io/actions/runs/51954960599",
+  "artifact_id": 17914965987,
   "artifact_name": "brief-window-feed",
-  "artifact_sha256": "c76f93d029e0a52906b457f618f12e7e0b7f0e157046d44d80677c882098c2d3",
-  "source_sha": "a995a6957936946c6566253449139dcffdd9abff",
-  "published_at": "2026-12-26T13:11:38.023643+00:00",
+  "artifact_sha256": "5480fccd46d9d96dc14d1e5ffea06ffc2b8e66928260cb3ccd4e759a941e04e1",
+  "source_sha": "ffbca7db3ad143ef6453a900c9ac36cfe963b4cc",
+  "published_at": "2026-12-26T13:34:05.888031+00:00",
   "ok": true,
-  "generated_at": "2026-12-26T13:11:05+00:00",
-  "cutoff": "2026-12-26T10:11:05+00:00",
+  "generated_at": "2026-12-26T13:33:36+00:00",
+  "cutoff": "2026-12-26T10:33:36+00:00",
   "lookback_hours": 3,
   "categories": [
     "玩卡",
@@ -19,7 +19,7 @@
     "理财"
   ],
   "total_posts": 46,
-  "total_topics": 17,
+  "total_topics": 21,
   "pages_fetched": 3,
   "error": null
 }
